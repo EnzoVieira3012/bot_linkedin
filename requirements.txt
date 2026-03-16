@@ -1,0 +1,7 @@
+fastapi==0.115.6
+uvicorn[standard]==0.30.6
+pydantic==2.10.4
+selenium==4.27.1
+webdriver-manager==4.0.2
+schedule==1.2.0
+python-dotenv==1.0.1
